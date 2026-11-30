@@ -1,0 +1,9 @@
+{
+  "name": "cabinet-lilyan",
+  "private": true,
+  "type": "module",
+  "description": "Site du Cabinet Dermo Lilyan — Dr Fatiha Hidour. Statique + une fonction serverless (api/chat.js) pour l'assistante Lily.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  }
+}

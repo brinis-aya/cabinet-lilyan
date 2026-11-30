@@ -1,0 +1,183 @@
+/* =========================================================
+   Traductions — le français est lu directement dans le HTML,
+   l'arabe est défini ici. Les contenus dynamiques (carte du
+   visage, diagnostic, programme mariée) sont dans DATA.
+   ========================================================= */
+window.AR = {
+  mq_laser:"إزالة الشعر بالليزر", mq_derm:"العناية بالبشرة", mq_bride:"العروس",
+  brand_sub:"عيادة ديرمو",
+  nav_soins:"العلاجات", nav_visage:"خريطة الوجه", nav_diag:"التشخيص", nav_mariee:"العروس", nav_doc:"الطبيبة", nav_contact:"اتصلي بنا",
+  cta_book:"احجزي موعد",
+  hero_eyebrow:"طب التجميل · مستغانم",
+  hero_t1:"حيث يلتقي", hero_t2:"الجمال", hero_t3:"بالخبرة.",
+  hero_lead:"في عيادة ديرمو ليليان، تُبرز الدكتورة فتيحة هيدور جمالك الطبيعي بلمسات طبية دقيقة، لطيفة ومصمّمة خصيصاً لكِ.",
+  hero_cta1:"احجزي موعدك", hero_cta2:"اكتشفي خريطة الوجه",
+  stat1:"متابِعة يثقن بنا", stat2:"تكوين مستمر في إسطنبول", stat3:"مجالات خبرة",
+  badge_1:"د.", badge_2:"طبيبة تجميل", chip1:"بوتوكس", chip2:"ليزر", chip3:"عناية",
+  soins_eyebrow:"خبراتنا", soins_title:"ثلاثة عوالم، <em>بصمة واحدة</em>: بصمتك.",
+  p1_title:"الحقن التجميلية", p1_desc:"تنعيم، إعادة رسم، وتجديد — بنتيجة طبيعية تشبهك.",
+  p1_a:"البوتوكس", p1_a_d:"الجبهة، خط العبوس، التجاعيد حول العين — لنظرة مرتاحة.",
+  p1_b:"الفيلر (حمض الهيالورونيك)", p1_b_d:"الشفاه، الوجنتين، الهالات، الذقن، وتحديد الفك.",
+  p1_c:"Full face 🇹🇷", p1_c_d:"تنسيق شامل للوجه مستوحى من التقنيات المكتسبة في إسطنبول.",
+  pillar_cta:"اطلبي موعداً ←",
+  p2_title:"إزالة الشعر بالليزر", p2_desc:"وداعاً للشعر غير المرغوب فيه، بلطف ولمدة طويلة.",
+  p2_a:"الوجه", p2_a_d:"الشارب، الذقن، الخدود.", p2_b:"الجسم", p2_b_d:"الإبط، الذراعين، الساقين، البيكيني، الظهر.",
+  p2_c:"باقات", p2_c_d:"جلسات مبرمجة لنتيجة تدريجية ودائمة.",
+  p3_title:"العناية بالبشرة", p3_desc:"بشرة صحية، مشرقة ورطبة، من الداخل إلى الخارج.",
+  p3_a:"PRP", p3_a_d:"البلازما الغنية بالصفائح لتجديد البشرة وتنشيط الشعر.",
+  p3_b:"ترطيب وإشراقة", p3_b_d:"علاجات لبشرة نضرة وممتلئة، جميلة حتى بدون مكياج.",
+  p3_c:"استشارة البشرة", p3_c_d:"تشخيص وبروتوكول مناسب لنوع بشرتك.",
+  fm_eyebrow:"خريطة تفاعلية", fm_title:"المسي منطقة. <em>اكتشفي</em> العلاج.",
+  fm_lead:"كل وجه فريد. اختاري المنطقة التي تهمّك لتري كيف يمكن للدكتورة هيدور مرافقتك.",
+  fm_empty:"اختاري نقطة مضيئة على الوجه ✦", fm_dur:"مدة الجلسة", fm_last:"النتيجة", fm_book:"احجزي هذا العلاج", fm_hint:"مرّري أو المسي النقاط ✦",
+  dg_eyebrow:"تشخيص الجمال", dg_title:"ثلاثة أسئلة. <em>بروتوكولك</em> الخاص.",
+  br_eyebrow:"برنامج العروس 🤍", br_title:"اليوم الكبير <em>يُحضَّر</em> مسبقاً.",
+  br_lead:"أدخلي تاريخ زفافك: نحسب لكِ رزنامة الجمال المثالية، من الليزر حتى آخر جلسة إشراقة.",
+  br_label:"تاريخ الزفاف", br_note:"رزنامة تقريبية — يُحدَّد البروتوكول النهائي خلال الاستشارة.",
+  doc_tag:"تكوين 2026", doc_eyebrow:"الطبيبة",
+  doc_lead:"طبيبة تجميل في مستغانم ومؤسسة عيادة ديرمو ليليان، تؤمن الدكتورة هيدور بجمال يحترم التناسق الطبيعي لكل وجه.",
+  doc_p:"في تكوين دائم، تطوّر تقنياتها بانتظام مع خبراء دوليين في إسطنبول، لتقدّم لكِ أحدث البروتوكولات — بكل أمان.",
+  doc_quote:"« المشكل والحل دايماً موجودين في عيادتنا. »",
+  v1:"إصغاء ونصيحة صادقة", v2:"نتائج طبيعية", v3:"نظافة وأمان طبي", v4:"متابعة بعد كل علاج",
+  pr_eyebrow:"مسارك معنا", pr_title:"من الاستشارة <em>إلى الابتسامة</em>.",
+  s1_t:"الاستشارة", s1_d:"نتحدث عن توقعاتك، بشرتك وسوابقك الصحية.",
+  s2_t:"خطة مخصّصة", s2_d:"بروتوكول شخصي، واضح وشفاف في الأسعار.",
+  s3_t:"العلاج", s3_d:"لمسة دقيقة في جو هادئ ومريح.",
+  s4_t:"المتابعة", s4_d:"مراقبة ونصائح لإطالة مدة النتيجة.",
+  tf_tag:"عرض حالي", tf_title:"الأسعار والعروض <em>الحالية</em>",
+  tf_desc:"أسعارنا وعروضنا (فيلر، بوتوكس، ليزر…) تُحدَّث باستمرار في ستوريات « TARIFS » و« Promo » على إنستغرام. اسألينا مباشرة عن سعر علاجك عبر واتساب.",
+  tf_cta1:"اطلبي الأسعار", tf_cta2:"شاهدي ستوري الأسعار",
+  ig_eyebrow:"على إنستغرام", ig_title:"مجتمع <em>ليليان</em>",
+  r1:"الريل الأكثر مشاهدة", r4:"تكوين مستمر", r6:"آراء الزبونات", r6s:"ستوري « Feed-back »",
+  faq_eyebrow:"أسئلة شائعة", faq_title:"ربما <em>تتساءلين</em>…", faq_lead:"سؤال آخر؟ راسلينا، نجيبك بكل سرور.",
+  q1:"هل البوتوكس مؤلم؟", a1:"يتم الحقن بإبرة رفيعة جداً؛ الإحساس قصير ومحتمل. الجلسة لا تتجاوز بضع دقائق.",
+  q2:"كم تدوم النتائج؟", a2:"عادةً يدوم البوتوكس من 4 إلى 6 أشهر، والفيلر من 6 إلى 18 شهراً حسب المنطقة والمنتج. توضّح لكِ الدكتورة كل شيء في الاستشارة.",
+  q3:"كم جلسة ليزر أحتاج؟", a3:"في المتوسط من 6 إلى 8 جلسات بفاصل بضعة أسابيع، حسب المنطقة ونوع الشعر والبشرة.",
+  q4:"هل ستكون النتيجة طبيعية؟", a4:"هذه أولويتنا: نُجمّل دون أن نُغيّر. الجرعة دائماً مناسبة لوجهك.",
+  q5:"هل هناك موانع؟", a5:"نعم، مثل الحمل والرضاعة وبعض الأمراض أو الأدوية. لذلك يبدأ كل علاج باستشارة طبية.",
+  ct_big1:"جمالك،", ct_big2:"خبرتنا.", ct_call:"اتصلي", ct_wa:"أرسلي رسالة", ct_where:"موقعنا", ct_rdv:"الاستشارات بموعد مسبق فقط. في حال وجود مانع، يرجى إعلامنا قبل 24 ساعة.", ct_addr:"حي 5 جويلية، العمارة D رقم 70 · مستغانم", q6:"وإذا لم أستطع الحضور إلى موعدي؟", a6:"لا مشكل: أعلمينا قبل 24 ساعة على الأقل بالهاتف أو واتساب على 05 42 14 80 27، حتى نعطي الموعد لزبونة أخرى.",
+  ft_r:"حيث يلتقي الجمال بالخبرة.",
+  nav_lily:"ليلي ✦", nav_lab:"Skin Lab",
+  ly_eyebrow:"مساعدة الجمال الذكية", ly_title:"أخبريني بما <em>يزعجك</em>.",
+  ly_lead:"ليلي هي مساعدة عيادة ليليان. صفي مشكلتك — بقع، حب الشباب، تجاعيد، شعر زائد، هالات… — وستشرح لكِ أي علاجات الدكتورة هيدور تناسبك.",
+  ly_f1:"تجيب بالعربية والفرنسية والإنجليزية", ly_f2:"متاحة 24/24 و7/7", ly_f3:"توجهك نحو العلاج والروتين المناسبين",
+  ly_disc:"ليلي تقدم معلومات عامة ولا تعوض الاستشارة الطبية. تُعالَج رسائلك بخدمة ذكاء اصطناعي: لا تشاركي فيها معلومات حساسة.",
+  ly_status:"متصلة · مستشارة جمال",
+  lab_title:"بشرتك، <em>روتينك</em>.", lab_lead:"اكتشفي نوع بشرتك، احصلي على روتين مخصص، ثم عودي كل يوم لتسجيل روتينك.",
+  lab_t1:"اختبار البشرة", lab_t2:"روتيني", lab_t3:"روتين اليوم",
+  fi_eyebrow:"بطاقات العلاجات", fi_title:"كل ما تحتاجين معرفته <em>قبل</em> المجيء.", fi_compare:"⇄ قارني العلاجات",
+  ba_eyebrow:"قبل · بعد", ba_title:"اسحبي <em>لتري</em> الفرق.", ba_lead:"حركي المؤشر على كل صورة.",
+  ba_note:"رسوم توضيحية كمثال. ستُنشر الصور الحقيقية للزبونات بموافقتهن الكتابية؛ والنتائج تختلف من شخص لآخر.",
+  su_eyebrow:"بعد علاجي", su_title:"نرافقك <em>كل يوم</em>.", su_lead:"اختاري العلاج الذي قمتِ به وتاريخه: تحصلين كل يوم على النصائح المناسبة وتذكير بالجلسة القادمة.",
+  su_which:"علاجي", su_when:"تاريخ العلاج",
+  gc_eyebrow:"بطاقة هدية", gc_title:"أهدي لحظة <em>ليليان</em>.", gc_lead:"لعيد ميلاد، للعيد، لعروس المستقبل أو لأمك: صممي بطاقتك، حمّليها واطلبيها عبر واتساب.",
+  gc_to:"إلى", gc_from:"من", gc_what:"الهدية", gc_msg:"رسالتك", gc_order:"اطلبي عبر واتساب", gc_dl:"⬇ حمّلي البطاقة", gc_note:"تُفعّل البطاقة بعد الدفع في العيادة. صالحة 6 أشهر.",
+  jr_eyebrow:"المجلة", jr_title:"نصائح و<em>حقائق</em> الجمال.",
+  tb_home:"الرئيسية", tb_soins:"العلاجات",
+  ct_rev:"رأيك يهمنا", ct_rev2:"اتركي تقييماً على Google"
+};
+
+window.DATA = {
+  fr:{
+    zones:[
+      {id:"front", x:200,y:112, zone:"Front", treat:"Botox — rides du front", desc:"Les lignes horizontales du front s'adoucissent pour un visage reposé, sans figer l'expression.", time:"10–15 min", last:"4 à 6 mois", wa:"Botox (rides du front)"},
+      {id:"lion", x:200,y:168, zone:"Entre les sourcils", treat:"Botox — ride du lion", desc:"On détend le muscle responsable de l'air « fâché » ou fatigué entre les sourcils.", time:"10 min", last:"4 à 6 mois", wa:"Botox (ride du lion)"},
+      {id:"oie", x:292,y:205, zone:"Coin des yeux", treat:"Botox — pattes d'oie", desc:"Un regard lumineux et ouvert : les ridules du sourire sont lissées en douceur.", time:"10 min", last:"4 à 6 mois", wa:"Botox (pattes d'oie)"},
+      {id:"cernes", x:158,y:238, zone:"Sous les yeux", treat:"Cernes — filler ou PRP", desc:"Comblement délicat du creux des cernes ou PRP pour une peau plus dense et moins marquée.", time:"20–30 min", last:"6 à 12 mois", wa:"Cernes (filler / PRP)"},
+      {id:"pommettes", x:268,y:262, zone:"Pommettes", treat:"Filler — pommettes", desc:"Redonner du volume et un effet « lifté » naturel au milieu du visage.", time:"30 min", last:"12 à 18 mois", wa:"Filler (pommettes)"},
+      {id:"levres", x:200,y:322, zone:"Lèvres", treat:"Filler — lèvres", desc:"Hydrater, redessiner l'ourlet ou ajouter du volume — toujours dans l'harmonie de votre visage.", time:"20–30 min", last:"6 à 12 mois", wa:"Filler (lèvres)"},
+      {id:"levre-sup", x:150,y:298, zone:"Lèvre supérieure", treat:"Épilation laser — visage", desc:"Fini la cire et le fil : le laser réduit durablement le duvet du visage.", time:"5–10 min", last:"Durable (6–8 séances)", wa:"Épilation laser (visage)"},
+      {id:"menton", x:200,y:395, zone:"Menton & mâchoire", treat:"Full face — ovale du visage", desc:"Définir la mâchoire, projeter le menton et harmoniser le profil, pour un visage structuré.", time:"45–60 min", last:"12 à 18 mois", wa:"Full face (ovale / menton)"},
+      {id:"peau", x:118,y:300, zone:"Qualité de peau", treat:"PRP & hydratation", desc:"Éclat, texture et hydratation profonde : une peau « bonne mine » même sans maquillage.", time:"30–45 min", last:"Cure de 3 séances", wa:"PRP / hydratation"}
+    ],
+    quiz:[
+      {q:"Quel est votre objectif principal ?", opts:[
+        {k:"rides", i:"〰️", t:"Effacer les rides", s:"Front, regard, ride du lion"},
+        {k:"volume", i:"💋", t:"Volume & contours", s:"Lèvres, pommettes, menton"},
+        {k:"eclat", i:"✨", t:"Éclat de la peau", s:"Teint terne, fatigue"},
+        {k:"poils", i:"🌿", t:"Poils indésirables", s:"Visage ou corps"},
+        {k:"global", i:"🌸", t:"Transformation globale", s:"Harmoniser tout le visage"}]},
+      {q:"Avez-vous déjà fait un soin esthétique ?", opts:[
+        {k:"jamais", i:"🌱", t:"Jamais", s:"Ce serait ma première fois"},
+        {k:"parfois", i:"🌷", t:"Une ou deux fois", s:"Je connais un peu"},
+        {k:"habituee", i:"💎", t:"Régulièrement", s:"Je fais un entretien"}]},
+      {q:"Avez-vous un événement en vue ?", opts:[
+        {k:"mariage", i:"👰🏻‍♀️", t:"Mon mariage", s:"Le grand jour approche"},
+        {k:"fete", i:"🎉", t:"Une fête / l'Aïd", s:"Dans les prochaines semaines"},
+        {k:"aucun", i:"☕", t:"Aucun", s:"Je prends soin de moi"}]}
+    ],
+    results:{
+      rides:{i:"💉", t:"Botox", d:"La toxine botulique est idéale pour adoucir les rides d'expression du haut du visage. Effet visible en 3 à 10 jours.", tags:["Front","Ride du lion","Pattes d'oie"]},
+      volume:{i:"💋", t:"Filler à l'acide hyaluronique", d:"Pour redessiner les lèvres, sublimer les pommettes ou définir le menton, avec un résultat immédiat et naturel.", tags:["Lèvres","Pommettes","Menton"]},
+      eclat:{i:"🧴", t:"PRP & soins éclat", d:"Le PRP et les soins d'hydratation régénèrent la peau pour un teint frais et lumineux.", tags:["PRP","Hydratation","Teint"]},
+      poils:{i:"✨", t:"Épilation laser", d:"Une réduction durable des poils en quelques séances, sur le visage comme sur le corps.", tags:["Visage","Corps","6–8 séances"]},
+      global:{i:"🇹🇷", t:"Full face", d:"Une approche globale qui combine plusieurs techniques pour harmoniser l'ensemble du visage.", tags:["Harmonisation","Botox + Filler","Sur-mesure"]}
+    },
+    mod:{jamais:"Pour une première fois, le Dr Hidour privilégie une approche douce et progressive.", parfois:"Nous adapterons le protocole à vos soins précédents.", habituee:"Parfait pour un entretien ou pour aller plus loin.",
+         mariage:"Découvrez aussi notre Programme Mariée ci-dessous 🤍", fete:"Prévoyez votre soin au moins 2 semaines avant l'événement.", aucun:""},
+    rTitle:"Notre recommandation", rBook:"Réserver sur WhatsApp", rAgain:"Recommencer", step:"Question", back:"← Retour",
+    waQuiz:"Bonjour Dr Hidour, d'après le diagnostic du site, je suis intéressée par : ",
+    waZone:"Bonjour Dr Hidour, je suis intéressée par le soin : ",
+    bride:[
+      {d:-180, t:"Épilation laser — 1re séance", p:"On commence tôt : 6 à 8 séances sont nécessaires pour un résultat parfait le jour J."},
+      {d:-120, t:"Consultation beauté complète", p:"Bilan de peau et plan personnalisé avec le Dr Hidour."},
+      {d:-60, t:"Cure PRP / hydratation", p:"Pour une peau dense, lumineuse et reposée."},
+      {d:-30, t:"Filler — lèvres & contours", p:"Le temps idéal pour que tout se mette en place naturellement."},
+      {d:-21, t:"Botox", p:"L'effet atteint son maximum pour le grand jour."},
+      {d:-7, t:"Soin éclat final", p:"Le coup d'éclat « bonne mine » de dernière minute."},
+      {d:0, t:"Le grand jour 🤍", p:"Vous êtes rayonnante. Félicitations !"}],
+    bCount:(n)=> n>0 ? `Plus que <b>${n}</b> jours avant le grand jour ✨` : (n===0 ? "C'est aujourd'hui ! Félicitations 🤍" : "Félicitations pour votre mariage 🤍"),
+    bPast:"Passé", bNext:"Prochaine étape", bIn:(n)=>`Dans ${n} j`, bTooLate:"(à adapter — délai court)"
+  },
+  ar:{
+    zones:[
+      {id:"front", zone:"الجبهة", treat:"بوتوكس — تجاعيد الجبهة", desc:"تنعيم الخطوط الأفقية للجبهة لوجه مرتاح دون تجميد التعابير.", time:"10–15 د", last:"4 إلى 6 أشهر", wa:"بوتوكس (الجبهة)"},
+      {id:"lion", zone:"بين الحاجبين", treat:"بوتوكس — خط العبوس", desc:"إرخاء العضلة المسؤولة عن مظهر الغضب أو التعب بين الحاجبين.", time:"10 د", last:"4 إلى 6 أشهر", wa:"بوتوكس (بين الحاجبين)"},
+      {id:"oie", zone:"زاوية العين", treat:"بوتوكس — تجاعيد العين", desc:"نظرة مشرقة ومنفتحة: تنعيم خطوط الابتسامة بلطف.", time:"10 د", last:"4 إلى 6 أشهر", wa:"بوتوكس (زاوية العين)"},
+      {id:"cernes", zone:"تحت العين", treat:"الهالات — فيلر أو PRP", desc:"ملء رقيق لتجويف الهالات أو PRP لبشرة أكثف وأقل إرهاقاً.", time:"20–30 د", last:"6 إلى 12 شهراً", wa:"الهالات (فيلر / PRP)"},
+      {id:"pommettes", zone:"الوجنتان", treat:"فيلر — الوجنتين", desc:"إعادة الحجم وتأثير شدّ طبيعي لوسط الوجه.", time:"30 د", last:"12 إلى 18 شهراً", wa:"فيلر (الوجنتين)"},
+      {id:"levres", zone:"الشفاه", treat:"فيلر — الشفاه", desc:"ترطيب، رسم الحواف أو إضافة حجم — دائماً بتناسق مع وجهك.", time:"20–30 د", last:"6 إلى 12 شهراً", wa:"فيلر (الشفاه)"},
+      {id:"levre-sup", zone:"الشارب", treat:"ليزر — الوجه", desc:"وداعاً للشمع والخيط: الليزر يقلّل شعر الوجه بشكل دائم.", time:"5–10 د", last:"دائم (6–8 جلسات)", wa:"ليزر (الوجه)"},
+      {id:"menton", zone:"الذقن والفك", treat:"Full face — تحديد الوجه", desc:"تحديد الفك وإبراز الذقن وتنسيق الملامح لوجه متناسق.", time:"45–60 د", last:"12 إلى 18 شهراً", wa:"Full face (الذقن / الفك)"},
+      {id:"peau", zone:"جودة البشرة", treat:"PRP وترطيب", desc:"إشراقة، ملمس وترطيب عميق: بشرة نضرة حتى بدون مكياج.", time:"30–45 د", last:"3 جلسات", wa:"PRP / ترطيب"}
+    ],
+    quiz:[
+      {q:"ما هو هدفك الأساسي؟", opts:[
+        {k:"rides", i:"〰️", t:"إزالة التجاعيد", s:"الجبهة، العينين، بين الحاجبين"},
+        {k:"volume", i:"💋", t:"الحجم والملامح", s:"الشفاه، الوجنتين، الذقن"},
+        {k:"eclat", i:"✨", t:"إشراقة البشرة", s:"بشرة باهتة، تعب"},
+        {k:"poils", i:"🌿", t:"الشعر غير المرغوب", s:"الوجه أو الجسم"},
+        {k:"global", i:"🌸", t:"تحوّل شامل", s:"تنسيق الوجه كاملاً"}]},
+      {q:"هل سبق لكِ القيام بعلاج تجميلي؟", opts:[
+        {k:"jamais", i:"🌱", t:"أبداً", s:"ستكون أول مرة"},
+        {k:"parfois", i:"🌷", t:"مرة أو مرتين", s:"أعرف قليلاً"},
+        {k:"habituee", i:"💎", t:"بانتظام", s:"أقوم بالصيانة"}]},
+      {q:"هل لديكِ مناسبة قريبة؟", opts:[
+        {k:"mariage", i:"👰🏻‍♀️", t:"زفافي", s:"اليوم الكبير يقترب"},
+        {k:"fete", i:"🎉", t:"حفلة / العيد", s:"في الأسابيع القادمة"},
+        {k:"aucun", i:"☕", t:"لا", s:"أهتم بنفسي فقط"}]}
+    ],
+    results:{
+      rides:{i:"💉", t:"البوتوكس", d:"مثالي لتنعيم تجاعيد التعابير في أعلى الوجه. تظهر النتيجة بين 3 و10 أيام.", tags:["الجبهة","بين الحاجبين","زاوية العين"]},
+      volume:{i:"💋", t:"الفيلر", d:"لإعادة رسم الشفاه، إبراز الوجنتين أو تحديد الذقن، بنتيجة فورية وطبيعية.", tags:["الشفاه","الوجنتان","الذقن"]},
+      eclat:{i:"🧴", t:"PRP وعلاجات الإشراقة", d:"الـ PRP والترطيب يجدّدان البشرة لإطلالة نضرة ومشرقة.", tags:["PRP","ترطيب","نضارة"]},
+      poils:{i:"✨", t:"إزالة الشعر بالليزر", d:"تقليل دائم للشعر في بضع جلسات، للوجه والجسم.", tags:["الوجه","الجسم","6–8 جلسات"]},
+      global:{i:"🇹🇷", t:"Full face", d:"مقاربة شاملة تجمع عدة تقنيات لتنسيق الوجه بالكامل.", tags:["تنسيق","بوتوكس + فيلر","حسب الطلب"]}
+    },
+    mod:{jamais:"لأول مرة، تفضّل الدكتورة هيدور مقاربة لطيفة وتدريجية.", parfois:"سنكيّف البروتوكول حسب علاجاتك السابقة.", habituee:"مثالي للصيانة أو للذهاب أبعد.",
+         mariage:"اكتشفي أيضاً برنامج العروس في الأسفل 🤍", fete:"خطّطي لعلاجك قبل المناسبة بأسبوعين على الأقل.", aucun:""},
+    rTitle:"توصيتنا", rBook:"احجزي عبر واتساب", rAgain:"إعادة", step:"السؤال", back:"→ رجوع",
+    waQuiz:"السلام عليكم دكتورة هيدور، حسب التشخيص في الموقع أنا مهتمة بـ: ",
+    waZone:"السلام عليكم دكتورة هيدور، أنا مهتمة بعلاج: ",
+    bride:[
+      {d:-180, t:"ليزر — الجلسة الأولى", p:"نبدأ مبكراً: تحتاجين 6 إلى 8 جلسات لنتيجة مثالية يوم الزفاف."},
+      {d:-120, t:"استشارة جمال شاملة", p:"تشخيص البشرة وخطة مخصّصة مع الدكتورة هيدور."},
+      {d:-60, t:"جلسات PRP / ترطيب", p:"لبشرة كثيفة، مشرقة ومرتاحة."},
+      {d:-30, t:"فيلر — الشفاه والملامح", p:"الوقت المثالي لتستقر النتيجة بشكل طبيعي."},
+      {d:-21, t:"بوتوكس", p:"يصل التأثير إلى ذروته في اليوم الكبير."},
+      {d:-7, t:"جلسة إشراقة أخيرة", p:"لمسة النضارة الأخيرة."},
+      {d:0, t:"اليوم الكبير 🤍", p:"أنتِ متألقة. مبروك!"}],
+    bCount:(n)=> n>0 ? `باقي <b>${n}</b> يوم على اليوم الكبير ✨` : (n===0 ? "اليوم هو اليوم! مبروك 🤍" : "مبروك زواجك 🤍"),
+    bPast:"تمّ", bNext:"الخطوة القادمة", bIn:(n)=>`بعد ${n} يوم`, bTooLate:"(يُكيَّف — المدة قصيرة)"
+  }
+};
