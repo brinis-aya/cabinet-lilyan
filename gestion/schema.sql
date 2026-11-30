@@ -76,6 +76,12 @@ begin
 end $$;
 create policy staff_only on staff for select to authenticated using (user_id = auth.uid());
 
+-- Table rights for logged-in users only (RLS above still limits them to staff); nothing for anon.
+revoke all on staff, treatments, patients, appointments, payments, expenses from anon;
+grant select on staff to authenticated;
+grant select, insert, update, delete on treatments, patients, appointments, payments, expenses to authenticated;
+grant execute on function is_staff() to authenticated;
+
 insert into treatments (name, duration_min)
 select n, d from (values ('Botox',20),('Filler',45),('Full face',90),('PRP',45),
   ('Épilation laser',30),('Soin hydratation',60),('Consultation',20)) v(n,d)
