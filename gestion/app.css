@@ -20,7 +20,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 /* header + tabs */
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:16px;padding:12px 16px;background:var(--bg);border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px}
-.brand__mark{width:30px;height:30px;fill:var(--rose)}
+.brand__mark{width:30px;height:34px;color:#b5677a;stroke-width:13}
 .brand b{display:block;font:500 18px/1 var(--head)}
 .brand small{color:var(--mute);font-size:12px}
 .tabs{position:fixed;inset:auto 12px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;padding:6px;border-radius:24px;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);box-shadow:var(--shadow);border:1px solid var(--line)}

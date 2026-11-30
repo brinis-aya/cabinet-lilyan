@@ -82,7 +82,7 @@ em{font-family:inherit;font-weight:inherit;background:var(--grad);background-siz
 .facemap .eyebrow,.suivi .eyebrow{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.16);color:#ffd0de}
 .eyebrow .num{font-family:var(--serif);font-weight:800;font-size:.72rem;letter-spacing:0;padding:3px 7px;border-radius:999px;background:var(--night);color:#fff}
 .brand__txt b{font-family:var(--serif);font-weight:800;font-size:1.25rem;letter-spacing:-.04em}
-.brand__mark{fill:url(#none);fill:#8a2f57}
+.brand__mark{color:#b5677a;stroke-width:13}
 .hero__title{font-weight:800;font-size:clamp(3rem,9.5vw,8.4rem);letter-spacing:-.06em;line-height:.9}
 html[lang="ar"] .hero__title{font-weight:700;font-size:clamp(2.6rem,8vw,6.2rem)}
 .hero__title .line:nth-child(2)>*{padding-inline-start:0}

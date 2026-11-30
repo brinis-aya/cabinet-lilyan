@@ -91,7 +91,7 @@ html[lang="ar"] .eyebrow{letter-spacing:0;font-size:.95rem}
 .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:100;width:min(1240px,100% - 24px);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 20px;border-radius:999px;transition:background .4s,box-shadow .4s,top .4s}
 .nav.scrolled{background:rgba(247,241,234,.78);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 10px 40px -20px rgba(42,21,32,.4),inset 0 0 0 1px rgba(255,255,255,.6)}
 .brand{display:flex;align-items:center;gap:10px}
-.brand__mark{width:34px;height:34px;fill:var(--wine);transition:transform .8s var(--ease)}
+.brand__mark{width:34px;height:38px;color:var(--wine);transition:transform .8s var(--ease)}
 .brand:hover .brand__mark{transform:rotate(360deg)}
 .brand__txt{display:flex;flex-direction:column;line-height:1}
 .brand__txt b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.35rem}

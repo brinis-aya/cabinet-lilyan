@@ -299,7 +299,7 @@ Message: ${g.msg||"—"}`, valid:"Valid 6 months · Cabinet Dermo Lilyan · Most
     const g = giftData(), th = THEMES[theme], tg = t().gift;
     const card = $("#gCard");
     card.style.cssText = `--a:${th.bg[0]};--b:${th.bg[1]};--ink:${th.ink};--acc:${th.acc}`;
-    card.innerHTML = `<svg class="gcard__lily" viewBox="0 0 40 40"><path d="M20 6c-5 8-5 16 0 24 5-8 5-16 0-24zM20 30c-8-2-13-7-15-14 7 1 12 6 15 14zm0 0c8-2 13-7 15-14-7 1-12 6-15 14z"/></svg>
+    card.innerHTML = `<svg class="gcard__lily" viewBox="-115 -2 230 258" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M0 86C3 52 17 24 42 6c5 32-12 62-42 80ZM0 86C-3 52-17 24-42 6c-5 32 12 62 42 80ZM0 86C28 58 62 44 104 48 86 72 50 86 0 86ZM0 86C-28 58-62 44-104 48-86 72-50 86 0 86ZM0 128C-18 110-50 110-52 126-54 142-20 146 0 128 20 110 50 110 52 126 54 142 20 146 0 128ZM-14 116C-38 104-70 100-92 108-108 114-104 132-92 128M14 116C38 104 70 100 92 108 108 114 104 132 92 128M0 128C-22 152-22 196 0 228 22 196 22 152 0 128Z"/><circle cx="0" cy="246" r="6" fill="currentColor" stroke="none"/></svg>
       <div class="gcard__top"><b>Lilyan</b><small>${tg.card}</small></div>
       <div class="gcard__what">${esc(g.what)}</div>
       <p class="gcard__msg">${esc(g.msg || tg.ph)}</p>
@@ -315,8 +315,8 @@ Message: ${g.msg||"—"}`, valid:"Valid 6 months · Cabinet Dermo Lilyan · Most
     const x = cv.getContext("2d");
     const grd = x.createLinearGradient(0, 0, W, H); grd.addColorStop(0, th.bg[0]); grd.addColorStop(1, th.bg[1]);
     x.fillStyle = grd; x.beginPath(); x.roundRect(0, 0, W, H, 48); x.fill();
-    x.save(); x.globalAlpha = .18; x.fillStyle = th.acc; x.translate(780, 120); x.scale(14, 14);
-    x.fill(new Path2D("M20 6c-5 8-5 16 0 24 5-8 5-16 0-24zM20 30c-8-2-13-7-15-14 7 1 12 6 15 14zm0 0c8-2 13-7 15-14-7 1-12 6-15 14z")); x.restore();
+    x.save(); x.globalAlpha = .18; x.strokeStyle = x.fillStyle = th.acc; x.translate(1010, 130); x.scale(2, 2); x.lineWidth = 6; x.lineCap = x.lineJoin = "round";
+    x.stroke(new Path2D("M0 86C3 52 17 24 42 6c5 32-12 62-42 80ZM0 86C-3 52-17 24-42 6c-5 32 12 62 42 80ZM0 86C28 58 62 44 104 48 86 72 50 86 0 86ZM0 86C-28 58-62 44-104 48-86 72-50 86 0 86ZM0 128C-18 110-50 110-52 126-54 142-20 146 0 128 20 110 50 110 52 126 54 142 20 146 0 128ZM-14 116C-38 104-70 100-92 108-108 114-104 132-92 128M14 116C38 104 70 100 92 108 108 114 104 132 92 128M0 128C-22 152-22 196 0 228 22 196 22 152 0 128Z")); x.beginPath(); x.arc(0, 246, 6, 0, 7); x.fill(); x.restore();
     const rtl = L === "ar"; x.direction = rtl ? "rtl" : "ltr"; x.textAlign = rtl ? "right" : "left";
     const X = rtl ? W - 80 : 80, serif = rtl ? "Readex Pro" : "Outfit", sans = rtl ? "Readex Pro" : "Plus Jakarta Sans";
     x.fillStyle = th.ink;
