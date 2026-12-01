@@ -1,6 +1,7 @@
 // One data API for both modes: Supabase (shared, online) or demo (localStorage on this device).
 const cfg = window.LILYAN_CONFIG || {};
-export const demo = !cfg.url || !cfg.key;
+// ?demo = try the app with sample data on this device only, no login (never touches Supabase).
+export const demo = !cfg.url || !cfg.key || new URLSearchParams(location.search).has("demo");
 
 // q = { eq:{col:val}, gte:[col,val], lt:[col,val], order:"col" }
 let sb, api;

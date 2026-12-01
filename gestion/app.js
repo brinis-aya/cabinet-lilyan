@@ -1,4 +1,4 @@
-import { db, demo } from "./db.js";
+import { db, demo } from "./db.js?v=2";
 import { t, lang, setLang } from "./i18n.js";
 
 /* ---------- helpers ---------- */
